@@ -53,7 +53,7 @@ const MOCK_TEMPLATES = [
     body {
       background: __theme_bg__;
       color: __theme_text__;
-      font-family: 'Inter', sans-serif;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       margin: 0;
       padding: __styles_padding__;
       display: flex;
@@ -335,7 +335,7 @@ const MOCK_TEMPLATES = [
     body {
       background: __theme_bg__;
       color: __theme_text__;
-      font-family: 'Inter', sans-serif;
+      font-family: Arial, Helvetica, sans-serif;
       margin: 0;
       padding: __styles_padding__;
       text-align: center;
@@ -405,5 +405,221 @@ const MOCK_TEMPLATES = [
       }
     },
     srcCode: `<!-- Embedded directly within the flagship category of the marketplace -->`
+  },
+  {
+    id: 'landing-saas',
+    name: 'Horizon — AI SaaS Intelligent Landing Page',
+    description: 'An exceptional single-page HTML layout for futuristic SaaS applications. Embedded with glowing dark buttons, organic gradients, features grid, and full pricing model structures.',
+    category: 'html',
+    type: 'HTML Template',
+    price: 15,
+    rating: 4.7,
+    reviews: 58,
+    downloads: 810,
+    isBestseller: false,
+    thumbnail: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80',
+    license: 'Commercial License',
+    updateDate: 'July 1, 2026',
+    features: ['Fully responsive CSS layouts', 'Beautiful grid pricing structures', 'Integrated contact form code'],
+    editableData: {
+      theme: { bg: '#05050C', surface: '#101026', primary: '#00C9B8', accent: '#FF4D6A', text: '#D4CCEE' },
+      texts: {
+        heroTitle: 'Horizon Intelligent SaaS',
+        heroSub: 'The complete command center for AI and serverless metrics optimization.',
+        aboutTitle: 'Powerful Modules',
+        aboutText: 'Analyze code and auto-scale functions across 50+ locations around the globe.',
+        btnText: 'Start Free Trial'
+      },
+      images: {
+        heroImg: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80',
+        logoImg: 'https://img.icons8.com/color/96/diamond.png'
+      },
+      styles: {
+        fontSize: '15px',
+        padding: '24px',
+        borderRadius: '12px'
+      }
+    },
+    srcCode: `<!DOCTYPE html><html><body style="background:__theme_bg__;color:__theme_text__;padding:__styles_padding__;text-align:center;font-family:sans-serif;"><div style="background:__theme_surface__;padding:40px;border-radius:__styles_borderRadius__;max-width:600px;margin:50px auto;"><h1 style="color:__theme_primary__">__texts_heroTitle__</h1><p style="font-size:__styles_fontSize__">__texts_heroSub__</p><p style="color:__theme_accent__">__texts_aboutText__</p><button style="background:__theme_primary__;color:#fff;border:none;padding:12px 30px;border-radius:100px;cursor:pointer;">__texts_btnText__</button></div></body></html>`
+  },
+  {
+    id: 'agency-nexus',
+    name: 'Nexus — Creative Studio & Digital Agency Portfolio',
+    description: 'Bold layout with luxury playfair typography, infinite-scroll grid, interactive web team blocks, and dynamic custom service accordions.',
+    category: 'html',
+    type: 'HTML Template',
+    price: 0,
+    rating: 4.9,
+    reviews: 64,
+    downloads: 1420,
+    isBestseller: false,
+    thumbnail: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80',
+    license: 'Personal Use',
+    updateDate: 'June 18, 2026',
+    features: ['Luxury Playfair display fonts', 'Interactive team cards', 'Fully clean SEO-indexed markup'],
+    editableData: {
+      theme: { bg: '#0A0A0A', surface: '#121212', primary: '#E8A020', accent: '#7C4DFF', text: '#F5F5F5' },
+      texts: {
+        heroTitle: 'NEXUS Studio',
+        heroSub: 'Crafting premium interactive digital masterpieces that convert viewers into loyal fans.',
+        aboutTitle: 'Our Philosophy',
+        aboutText: 'Zero margins, zero placeholders — just raw architectural beauty and state-of-the-art WebGL.',
+        btnText: 'Let\'s Collaborate'
+      },
+      images: {
+        heroImg: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80',
+        logoImg: 'https://img.icons8.com/color/96/diamond.png'
+      },
+      styles: {
+        fontSize: '16px',
+        padding: '30px',
+        borderRadius: '8px'
+      }
+    },
+    srcCode: `<!DOCTYPE html><html><body style="background:__theme_bg__;color:__theme_text__;padding:__styles_padding__;font-family:Georgia,serif;text-align:center;"><div style="background:__theme_surface__;padding:50px;border-radius:__styles_borderRadius__;border:1px solid #333;"><h1 style="color:__theme_primary__;font-size:3em">__texts_heroTitle__</h1><p style="font-size:__styles_fontSize__">__texts_heroSub__</p><hr style="border-color:__theme_accent__;width:100px;margin:20px auto;"><p>__texts_aboutText__</p><button style="background:__theme_accent__;color:#fff;padding:12px 30px;border-radius:4px;border:none;cursor:pointer;">__texts_btnText__</button></div></body></html>`
+  },
+  {
+    id: 'restaurant-taste',
+    name: 'Gusto — Luxury Restaurant Landing & Menu Page',
+    description: 'A beautiful luxury website optimized for restaurants and cafes. Showcases stunning interactive menus, automated reservation system block, and organic animations.',
+    category: 'html',
+    type: 'HTML Template',
+    price: 12,
+    rating: 4.8,
+    reviews: 32,
+    downloads: 540,
+    isBestseller: false,
+    thumbnail: 'https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=600&q=80',
+    license: 'Commercial License',
+    updateDate: 'May 20, 2026',
+    features: ['Interactive reservation picker', 'Fully responsive mobile menu', 'High-end imagery galleries'],
+    editableData: {
+      theme: { bg: '#0A0503', surface: '#1C120C', primary: '#E8A020', accent: '#00C9B8', text: '#F2ECE4' },
+      texts: {
+        heroTitle: 'GUSTO RISTORANTE',
+        heroSub: 'Experiencing the finest luxury gastronomic menu in the metropolitan center.',
+        aboutTitle: 'Signature Specialties',
+        aboutText: 'Fresh, locally-sourced high culinary masterpieces cooked directly by Italian Michelin-starred executive chefs.',
+        btnText: 'Book Private Table'
+      },
+      images: {
+        heroImg: 'https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=600&q=80',
+        logoImg: 'https://img.icons8.com/color/96/diamond.png'
+      },
+      styles: {
+        fontSize: '15px',
+        padding: '24px',
+        borderRadius: '30px'
+      }
+    },
+    srcCode: `<!DOCTYPE html><html><body style="background:__theme_bg__;color:__theme_text__;padding:__styles_padding__;text-align:center;font-family:sans-serif;"><div style="background:__theme_surface__;padding:40px;border-radius:__styles_borderRadius__;max-width:500px;margin:50px auto;border:1px solid __theme_primary__;"><h1 style="color:__theme_primary__;letter-spacing:2px;">__texts_heroTitle__</h1><p style="font-size:__styles_fontSize__">__texts_heroSub__</p><p style="color:__theme_accent__">__texts_aboutText__</p><button style="background:__theme_primary__;color:#000;font-weight:bold;padding:12px 30px;border:none;border-radius:4px;cursor:pointer;">__texts_btnText__</button></div></body></html>`
+  },
+  {
+    id: 'resume-modern',
+    name: 'Zenith — Premium Interactive CV & Resume',
+    description: 'A professional and clean resume template perfect for developers, designers, and managers. Supports print-friendly formats, interactive skills indicators, and PDF export.',
+    category: 'print',
+    type: 'CV & Resume',
+    price: 0,
+    rating: 4.9,
+    reviews: 145,
+    downloads: 4120,
+    isBestseller: true,
+    thumbnail: 'https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=600&q=80',
+    license: 'Personal & Professional Use',
+    updateDate: 'July 8, 2026',
+    features: ['Fully responsive A4 print styles', 'Editable timeline block', 'Clean skill level sliders'],
+    editableData: {
+      theme: { bg: '#FFFFFF', surface: '#F3F4F6', primary: '#2563EB', accent: '#4B5563', text: '#1F2937' },
+      texts: {
+        heroTitle: 'Alex Zenith Mercer',
+        heroSub: 'Principal Solutions Architect & UI Dev Lead',
+        aboutTitle: 'Technical Core',
+        aboutText: '10+ years experience building highly performant Node, React, and Cloudflare serverless solutions.',
+        btnText: 'Download CV PDF'
+      },
+      images: {
+        heroImg: 'https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=600&q=80',
+        logoImg: 'https://img.icons8.com/color/96/diamond.png'
+      },
+      styles: {
+        fontSize: '14px',
+        padding: '40px',
+        borderRadius: '8px'
+      }
+    },
+    srcCode: `<!DOCTYPE html><html><body style="background:__theme_bg__;color:__theme_text__;padding:__styles_padding__;font-family:sans-serif;max-width:800px;margin:auto;"><div style="background:__theme_surface__;padding:40px;border-radius:__styles_borderRadius__;"><h1 style="color:__theme_primary__;margin-bottom:5px;">__texts_heroTitle__</h1><h3 style="color:__theme_accent__;margin-top:0;">__texts_heroSub__</h3><p style="font-size:__styles_fontSize__;line-height:1.6;">__texts_aboutText__</p><hr style="border-color:#ccc;margin:20px 0;"><button style="background:__theme_primary__;color:#fff;border:none;padding:10px 25px;border-radius:4px;font-weight:bold;cursor:pointer;">__texts_btnText__</button></div></body></html>`
+  },
+  {
+    id: 'notion-planner',
+    name: 'Chronos — Luxury Productive Planner & Notion System',
+    description: 'A beautiful and productivity-engineered HTML hub built to replicate premium Notion setups. Fully customized sidebar nodes, calendar modules, and kanban cards.',
+    category: 'business',
+    type: 'Notion Template',
+    price: 9,
+    rating: 4.8,
+    reviews: 49,
+    downloads: 710,
+    isBestseller: false,
+    thumbnail: 'https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=600&q=80',
+    license: 'Personal License',
+    updateDate: 'July 3, 2026',
+    features: ['Dynamic task managers', 'Pre-configured workspace dashboards', 'Complete monthly habits planners'],
+    editableData: {
+      theme: { bg: '#1E1E1E', surface: '#2D2D2D', primary: '#A855F7', accent: '#00C9B8', text: '#E5E7EB' },
+      texts: {
+        heroTitle: 'CHRONOS Life Hub',
+        heroSub: 'Manage tasks, track physical health habits, and map engineering workflows in luxury glass dashboards.',
+        aboutTitle: 'Habits Block',
+        aboutText: 'Read 30 mins, drink 3L water, and execute daily serverless code validations.',
+        btnText: 'Add to Workspace'
+      },
+      images: {
+        heroImg: 'https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=600&q=80',
+        logoImg: 'https://img.icons8.com/color/96/diamond.png'
+      },
+      styles: {
+        fontSize: '13px',
+        padding: '20px',
+        borderRadius: '10px'
+      }
+    },
+    srcCode: `<!DOCTYPE html><html><body style="background:__theme_bg__;color:__theme_text__;padding:__styles_padding__;font-family:monospace;"><div style="background:__theme_surface__;padding:30px;border-radius:__styles_borderRadius__;max-width:550px;margin:40px auto;border-left:5px solid __theme_primary__;"><h2>__texts_heroTitle__</h2><p style="font-size:__styles_fontSize__">__texts_heroSub__</p><div style="background:#444;padding:15px;border-radius:4px;color:__theme_accent__">__texts_aboutText__</div><button style="background:__theme_primary__;color:#fff;border:none;padding:8px 20px;border-radius:4px;margin-top:15px;cursor:pointer;">__texts_btnText__</button></div></body></html>`
+  },
+  {
+    id: 'dashboard-admin',
+    name: 'Helios — Glassmorphic Enterprise Admin & Dashboard',
+    description: 'An premium, ultra-modern HTML/Tailwind admin dashboard template. Featuring clean glass controls, interactive canvas charts, settings panel, and complete user table listings.',
+    category: 'html',
+    type: 'Dashboard Panels',
+    price: 35,
+    rating: 4.9,
+    reviews: 92,
+    downloads: 1350,
+    isBestseller: true,
+    thumbnail: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80',
+    license: 'Commercial License (Unlimited Domains)',
+    updateDate: 'July 9, 2026',
+    features: ['Chart.js analytical chart hooks', '10+ responsive sub-tables', 'Fully custom dark theme switcher'],
+    editableData: {
+      theme: { bg: '#080517', surface: '#110D2C', primary: '#7C4DFF', accent: '#00C9B8', text: '#E2DBF7' },
+      texts: {
+        heroTitle: 'HELIOS Admin Portal',
+        heroSub: 'Real-time sales, user metrics, and serverless compute node monitoring.',
+        aboutTitle: 'Active Nodes',
+        aboutText: '99.99% system availability with active CDN routing nodes in US, EU, and Asia.',
+        btnText: 'Manage Cluster Node'
+      },
+      images: {
+        heroImg: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80',
+        logoImg: 'https://img.icons8.com/color/96/diamond.png'
+      },
+      styles: {
+        fontSize: '14px',
+        padding: '24px',
+        borderRadius: '20px'
+      }
+    },
+    srcCode: `<!DOCTYPE html><html><body style="background:__theme_bg__;color:__theme_text__;padding:__styles_padding__;font-family:sans-serif;"><div style="background:__theme_surface__;padding:40px;border-radius:__styles_borderRadius__;max-width:650px;margin:50px auto;border:1px solid #2e1d75;"><h2 style="color:#fff">__texts_heroTitle__</h2><h4 style="color:__theme_accent__">__texts_heroSub__</h4><p style="font-size:__styles_fontSize__">__texts_aboutText__</p><button style="background:__theme_primary__;color:#fff;border:none;padding:12px 28px;border-radius:10px;font-weight:bold;cursor:pointer;">__texts_btnText__</button></div></body></html>`
   }
 ];
